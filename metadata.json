@@ -1,0 +1,6 @@
+{
+  "name": "Inventory and Stock-out Prediction Assistant",
+  "description": "Deterministic inventory forecasting, stock-out risk detection, what-if simulation, and AI decision assistant backed by sales history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,21 @@
+sku,product,category,supplier,unit_cost_gbp,sell_price_gbp,lead_time_days,pack_size,stock_on_hand,on_order_units,order_due_in_days
+SKU001,A4 Copier Paper (box),Stationery,PaperCo,11.5,17.0,5,20,86,0,0
+SKU002,Blue Ballpoint Pens (50),Stationery,PaperCo,4.2,7.5,5,24,371,0,0
+SKU003,Lever Arch Files (10),Stationery,PaperCo,9.0,14.0,5,10,542,0,0
+SKU004,Parcel Tape (36 rolls),Packaging,PackRight,14.0,22.0,7,12,128,120,3
+SKU005,Cardboard Boxes M (25),Packaging,PackRight,12.0,19.5,7,40,206,0,0
+SKU006,Bubble Wrap Roll,Packaging,PackRight,8.5,15.0,7,10,162,0,0
+SKU007,Stretch Film (6),Packaging,PackRight,16.0,26.0,7,6,313,0,0
+SKU008,Nitrile Gloves (100),Safety,SafeSource,5.0,9.0,10,50,233,200,8
+SKU009,Hi-Vis Vest,Safety,SafeSource,2.8,6.0,10,25,442,0,0
+SKU010,Safety Boots,Safety,SafeSource,21.0,39.0,14,6,33,0,0
+SKU011,Hand Sanitiser 5L,Cleaning,CleanLine,9.5,16.0,4,4,18,0,0
+SKU012,Surface Spray (12),Cleaning,CleanLine,13.0,21.0,4,12,180,0,0
+SKU013,Blue Paper Roll (6),Cleaning,CleanLine,7.0,12.5,4,24,85,96,2
+SKU014,Bin Liners (200),Cleaning,CleanLine,6.5,11.0,4,20,928,0,0
+SKU015,Instant Coffee 750g,Catering,BrewSupply,8.0,13.5,6,12,81,0,0
+SKU016,Tea Bags (1100),Catering,BrewSupply,11.0,18.0,6,6,175,0,0
+SKU017,Paper Cups (1000),Catering,BrewSupply,15.0,24.0,6,5,39,0,0
+SKU018,AA Batteries (48),Electrical,VoltHub,9.0,16.0,12,10,154,60,6
+SKU019,LED Bulbs (10),Electrical,VoltHub,8.0,15.0,12,10,287,0,0
+SKU020,Extension Lead 4-way,Electrical,VoltHub,5.5,11.0,12,8,41,0,0
